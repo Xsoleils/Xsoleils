@@ -1,11 +1,7 @@
 <h1 align="center">Soleil</h1>
 <h3 align="center"> </h3>
 
-- 🔭 Steam Playtime Manager [Steam Playtime Manager](https://github.com/Xsoleils/steam-playtime-manager)
 
-- 👨‍💻 Bak Herşey Burda [https://github.com/Xsoleils](https://github.com/Xsoleils)
-
-- 📫 Ulaşmak İstersen **soleil206520@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
