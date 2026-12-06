@@ -26,9 +26,7 @@ Linux • Mobile Porting (Halium / Ubuntu Touch) • Fedora KDE • Terminal Too
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | [herolte-ubuntu-touch-24.04](https://github.com/Xsoleils/herolte-ubuntu-touch-24.04) | Samsung Galaxy S7 (`herolte`) Ubuntu Touch `24.04-1.x` QA audit, `udev`/Python fixes, upstream drafts & Turkish `.po` files | Python, Shell, udev |
-| [sopardus](https://github.com/Xsoleils/sopardus) | Modular, idempotent post-install setup for Fedora KDE | Shell |
 | [ios-a5xelte](https://github.com/Xsoleils/ios-a5xelte) | Low-level Exynos (`a5xelte`) device experiments | C |
-| [awesome-cli-coding-agents](https://github.com/Xsoleils/awesome-cli-coding-agents) | Curated directory of terminal-native AI coding agents and harnesses | Python, Markdown |
 
 ---
 
