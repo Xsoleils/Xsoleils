@@ -4,7 +4,7 @@
 
   <br /><br />
 
-  <h3>Hi, I'm Xsoleils</h3>
+  <h3>Hi, I'm Soleil</h3>
   <p>
     <i>Simple, calm, and building things.</i>
   </p>
