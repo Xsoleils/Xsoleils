@@ -1,12 +1,12 @@
 <div align="center">
 
-  <img src="./tablo.jpg" alt="profil görseli" width="420" />
+  <img src="./tablo.jpg" alt="profile art" width="420" />
 
   <br /><br />
 
-  <h3>Selam, ben Xsoleils</h3>
+  <h3>Hi, I'm Xsoleils</h3>
   <p>
-    <i>Sade, sakin ve üretken.</i>
+    <i>Simple, calm, and building things.</i>
   </p>
 
 </div>
@@ -15,10 +15,10 @@
 
 <div align="center">
 
-  **Nelerle uğraşıyorum?** · `Yazılım` · `Tasarım` · `Yeni şeyler keşfetmek`
+  **What I'm into** · `Software` · `Design` · `Exploring new things`
 
   <br />
 
-  **Bana ulaş** · [GitHub](https://github.com/Xsoleils)
+  **Find me** · [GitHub](https://github.com/Xsoleils)
 
 </div>
