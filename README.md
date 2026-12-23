@@ -6,7 +6,7 @@
 
   <h3>Hi, I'm Soleil</h3>
   <p>
-    <i>Simple, calm, and building things.</i>
+    <i>Keep it simple, verifiable, and open.</i>
   </p>
 
 </div>
