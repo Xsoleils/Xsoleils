@@ -19,6 +19,6 @@
 
   <br />
 
-  **Find me** · [GitHub](https://github.com/Xsoleils)
+  **Find me** · [GitHub](https://github.com/Xsoleils) · [Instagram](https://www.instagram.com/kesinsoleil/) 
 
 </div>
